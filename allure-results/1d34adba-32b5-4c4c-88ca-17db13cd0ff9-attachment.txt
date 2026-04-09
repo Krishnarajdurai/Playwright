@@ -1,0 +1,4 @@
+[LOG]: Launch App
+[LOG]: Login
+[LOG]: Get top 2 expensive items
+[LOG]: Add items

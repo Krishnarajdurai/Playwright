@@ -1,0 +1,8 @@
+[LOG]: Launch App
+[LOG]: Login
+[LOG]: Get top 2 expensive items
+[LOG]: Add items
+[LOG]: Remove cheaper item
+[LOG]: Fill checkout
+[LOG]: Validate price
+[LOG]: Test completed

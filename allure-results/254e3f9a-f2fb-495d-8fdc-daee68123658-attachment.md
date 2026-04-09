@@ -1,0 +1,930 @@
+# Page snapshot
+
+```yaml
+- navigation "Shortcuts menu":
+  - heading "Skip to" [level=2]
+  - list "Skip to":
+    - listitem:
+      - link "main content":
+        - /url: "#skippedLink"
+        - text: Main content
+    - listitem:
+      - link "Results":
+        - /url: .s-asin a:has(h2)
+  - heading "Keyboard shortcuts" [level=2]
+  - list "Keyboard shortcuts":
+    - listitem:
+      - link "Search, alt, forward slash":
+        - /url: javascript:void(0)
+    - listitem:
+      - link "Cart, shift, alt, c":
+        - /url: javascript:void(0)
+    - listitem:
+      - link "Home, shift, alt, h":
+        - /url: javascript:void(0)
+    - listitem:
+      - link "Your orders, shift, alt, o":
+        - /url: javascript:void(0)
+    - listitem:
+      - button "Show/hide shortcuts, shift, alt, z"
+  - text: To move between items, use your keyboard's up or down arrows.
+- banner:
+  - navigation "Primary":
+    - link "Amazon.in":
+      - /url: /ref=nav_logo
+      - text: .in
+    - button "Delivering to Chennai 600042 Update location"
+    - search:
+      - text: All
+      - combobox "Select the department you want to search in":
+        - option "All Categories" [selected]
+        - option "Alexa Skills"
+        - option "Amazon Devices"
+        - option "Amazon Fashion"
+        - option "Amazon Fresh"
+        - option "Amazon Fresh Meat"
+        - option "Amazon Pharmacy"
+        - option "Appliances"
+        - option "Apps & Games"
+        - option "Audible Audiobooks"
+        - option "Baby"
+        - option "Beauty"
+        - option "Books"
+        - option "Car & Motorbike"
+        - option "Clothing & Accessories"
+        - option "Collectibles"
+        - option "Computers & Accessories"
+        - option "Deals"
+        - option "Electronics"
+        - option "Furniture"
+        - option "Garden & Outdoors"
+        - option "Gift Cards"
+        - option "Grocery & Gourmet Foods"
+        - option "Health & Personal Care"
+        - option "Home & Kitchen"
+        - option "Industrial & Scientific"
+        - option "Jewellery"
+        - option "Kindle Store"
+        - option "Luggage & Bags"
+        - option "Luxury Beauty"
+        - option "Movies & TV Shows"
+        - option "MP3 Music"
+        - option "Music"
+        - option "Musical Instruments"
+        - option "Office Products"
+        - option "Pet Supplies"
+        - option "Prime Video"
+        - option "Shoes & Handbags"
+        - option "Software"
+        - option "Sports, Fitness & Outdoors"
+        - option "Subscribe & Save"
+        - option "Tools & Home Improvement"
+        - option "Toys & Games"
+        - option "Under ₹500"
+        - option "Video Games"
+        - option "Watches"
+      - searchbox "Search Amazon.in": iphone air
+      - button "Go"
+    - link "Choose a language for shopping in Amazon India. The current selection is English (EN).":
+      - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+      - img "India"
+      - text: EN
+    - button "Expand to Change Language or Country"
+    - link "Hello, sign in Account & Lists":
+      - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3Diphone%2520air%26i%3Daps%26ref%3Dnav_ya_signin%26crid%3D2E33650TKVUI8%26sprefix%3Diphone%252Caps%252C594&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+    - button "Expand Account and Lists"
+    - link "Returns & Orders":
+      - /url: /gp/css/order-history?ref_=nav_orders_first
+    - link "0 items in cart":
+      - /url: /gp/cart/view.html?ref_=nav_cart
+    - button "Open All Categories Menu": All
+    - list:
+      - listitem:
+        - link "Fresh":
+          - /url: /fresh?ref_=nav_cs_grocery
+        - button "Fresh Details"
+      - listitem:
+        - link "MX Player":
+          - /url: /minitv?ref_=nav_avod_desktop_topnav
+      - listitem:
+        - link "Sell":
+          - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+      - listitem:
+        - link "Bestsellers":
+          - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+      - listitem:
+        - link "Mobiles":
+          - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+      - listitem:
+        - link "Today's Deals":
+          - /url: /deals?ref_=nav_cs_gb
+      - listitem:
+        - link "Customer Service":
+          - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+      - listitem:
+        - link "New Releases":
+          - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+      - listitem:
+        - link "Prime":
+          - /url: /prime?ref_=nav_cs_primelink_nonmember
+        - button "Prime Details"
+      - listitem:
+        - link "Fashion":
+          - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+      - listitem:
+        - link "Electronics":
+          - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+      - listitem:
+        - link "Amazon Pay":
+          - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+      - listitem:
+        - link "Home & Kitchen":
+          - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+      - listitem:
+        - link "Computers":
+          - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+      - listitem:
+        - link "Toys & Games":
+          - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+      - listitem:
+        - link "Books":
+          - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+      - listitem:
+        - link "Gift Cards":
+          - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+      - listitem:
+        - link "Beauty & Personal Care":
+          - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+      - listitem:
+        - link "Car & Motorbike":
+          - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+      - listitem:
+        - link "Home Improvement":
+          - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+      - listitem:
+        - link "Custom Products":
+          - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+      - listitem:
+        - link "Sports, Fitness & Outdoors":
+          - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+      - listitem:
+        - link "Grocery & Gourmet Foods":
+          - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+      - listitem:
+        - link "Health, Household & Personal Care":
+          - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+      - listitem:
+        - link "Video Games":
+          - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+      - listitem:
+        - link "Pet Supplies":
+          - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+      - listitem:
+        - link "Baby":
+          - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+      - listitem:
+        - link "Subscribe & Save":
+          - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+      - listitem:
+        - link "AmazonBasics":
+          - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+      - listitem:
+        - link "Audible":
+          - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+      - listitem:
+        - link "Kindle eBooks":
+          - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+      - listitem:
+        - link "Flights":
+          - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+    - link:
+      - /url: /gp/video/ssoredirect/?ie=UTF8&pvp=%2F%3Fref_%3Ddvm_crs_in_s_gw_swm_dk_np_nowusee3&ref_=nav_swm_dvm_crs_in_s_gw_swm_dk_np_nowusee3&pf_rd_p=4b56f443-bcba-4c4b-a7b1-de306e2dc046&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V
+    - dialog
+- 'heading "1-16 of over 5,000 results for \"iphone air\" Sort by: Featured" [level=1]':
+  - heading "1-16 of over 5,000 results for \"iphone air\"" [level=2]
+  - text: "Sort by:"
+  - combobox "Sort by:":
+    - option "Featured" [selected]
+    - 'option "Price: Low to High"'
+    - 'option "Price: High to Low"'
+    - option "Avg. Customer Review"
+    - option "Newest Arrivals"
+    - option "Best Sellers"
+- link "Apple":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A035331824QPXEBDIB44W-A010788238L8KS1TA4CD2&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&lp_asins=B0FQFJGP8S%2CB0FQFTV1NP%2CB0FQG8LLXS&lp_query=iphone%20air&lp_slot=auto-sparkle-hsa-tetris&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_logo&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+  - img "Apple"
+- heading "iPhone Air. The thinnest iPhone ever." [level=2]
+- link "Shop Apple":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A035331824QPXEBDIB44W-A010788238L8KS1TA4CD2&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&lp_asins=B0FQFJGP8S%2CB0FQFTV1NP%2CB0FQG8LLXS&lp_query=iphone%20air&lp_slot=auto-sparkle-hsa-tetris&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_cta&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+- link "Apple":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A035331824QPXEBDIB44W-A010788238L8KS1TA4CD2&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&lp_asins=B0FQFJGP8S%2CB0FQFTV1NP%2CB0FQG8LLXS&lp_query=iphone%20air&lp_slot=auto-sparkle-hsa-tetris&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_ls_dpc&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+  - img "Apple"
+- list "Products":
+  - listitem:
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFJGP8S/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_0_img&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - 'img "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"'
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFJGP8S/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_0_title&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+    - link "Rated 4.6 out of 5 stars by 49 reviews. Go to review section.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFJGP8S/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_0_rating&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9#customerReviews
+      - text: 4.6 out of 5 stars. 49
+    - link "Eligible for Prime.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFJGP8S/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_0_price&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - img "Eligible for Prime."
+  - listitem:
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFTV1NP/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_1_img&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - 'img "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"'
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFTV1NP/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_1_title&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+    - link "Rated 4 out of 5 stars by 34 reviews. Go to review section.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFTV1NP/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_1_rating&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9#customerReviews
+      - text: 4 out of 5 stars. 34
+    - link "Eligible for Prime.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQFTV1NP/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-2-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_1_price&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - img "Eligible for Prime."
+  - listitem:
+    - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQG8LLXS/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_2_img&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - 'img "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"'
+    - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQG8LLXS/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_2_title&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+    - link "Rated 3.2 out of 5 stars by 3 reviews. Go to review section.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQG8LLXS/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_2_rating&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9#customerReviews
+      - text: 3.2 out of 5 stars. 3
+    - link "Eligible for Prime.":
+      - /url: https://aax-eu-zaz.amazon.in/x/c/JGyowCw7u5OaCU6GEVJ-ZQEAAAGdON-2OgoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC89pNY/clv1c_ek-YBPHTLcbW7kZnO0xpLWbeGbMjvv5fMmmLyyP-l0qLjery0W2YYWbaldlmgrKNyvvF2MFL0-gxOtucN0-tw9IKrEqgGbvZwvQRHeG7Y5Oag3BnGv605fSLAlJ9uFgRt1qdDdNKkjpzm7H01Q-PraDmqo9SlEDy0sX2zQekROZ-WeYUJvRFnqagnAP353tvnpZndby4y2V4l0yd1ghGO-ifCWtskge8nGaujBtmgcjkq_i3gOVhvVf-tA4pwhTa7t0eEEmpMzI6IDsTjgYkiMk9inwefrpgnQN8dae94OduKPQKnxQoeHFQzLmZvZbZ7pQGJTS2DuqVVyjjp6gXjIYo3eouUTJKVzej2s-DjLFmcSHWPW_bOthT2LWm8w77y2NtdMDrb7TvYFSRGW_lmpS2jKNLPJFz6GC7k0LZ7o_uoOHlFYPvzzK68mQy3NAiY4Jl3NrNWp2_8BAe1fGbqyAJNcmF5bvfop0vIwq6Krjx_SEnwbiSUBn80A-cNHz1Cbd_-NcC1W5KVL8eJvWMAN4TiOPAsFjboxiLdRT34CfOzWd2UrvBxWETxNU4lxTt-8eOaIx-wGrHeVOnQBhet0cytimyePKvgMjCtS_U1T_4f99xlH2R0kY8Pq52RcCK2833BruayZQM27hRZd8JZuGmI48ZdCU5rUHrEZ3dWoca7iNSjAhNcbxTqi1ohR5tnn_YEy54Nc0sd63qdF1IRebc7RMy1_iVVqHVdCv111uuX_Rtgz6Ygc86xxc8-PSf6DtU-mmGByG5Ivsal9l4cgKsuYPqEkAM68shOO5P2h-XQ2NSu0qSQQ9lX6Ca4QG0ZE3FK8wD8t7smR-I-Eas_wljSTgBG8NQ4HvRvDFB1EGXR9_hajg9FkbTxa9OgUfTsDCUrtRCxWLRX1fxWbVY0RwougShFdgpEbRlA8kN-0yPU3mfXiLaq1O1UcNxaB_urf4OxaB4iPJeha0qTVj8WqRf3w3FsxldSdUQWxHh87ipuQmX7mu5xa2L7sgC1YyG783RXAoE9DG8O2F2RTUdOKcM7vmgDxnc72lFu2NuwV1U856GWQNJSy_sYvC4u1Ge1ckkWUYpobZhOua7L2iUsH5UPL5kIcxlkppF6IuIWPj62H2xpWok50gnLbQPw2bs2Nv6bgXogq-PfiQPmlUTqpxw8cMkX_cUfBsjMo_fg-5m_F4RGfZW27RAtbPvfqov_9AvfQy-fbooNbwDVwhArY-31VzgxO5Odk5pocJArnIJuwlKcWpL-ogSFrpO-F8lSaeFLmxZV_j7IC_HKT33A4Xo5Gb92Wgcl1R8Ch4NTRb4ScBcyet_NNYwvCMrXOWGxpvKzdKdf75jC7LpNrZI3DlEf_vVuofFfqCXZmiJYN2ez7FEKpvsr6H3nrgb5gqE7FgTBz74eKhrNWW68vgdKjSqKm4UUoDQQ3kwlc8wxILNSiM7qjcyjDototXhuxu7fdOMqJnyZBbYtPU2JCYGfKZoNR7O-4E3hBMxNaOYeySGrMUtZDYrU33m_-EwAY68wQlXqG6e1hwjC-Ddy5WpHyojZgpY51BaPLZ7Y1PzNRGlAEKsOhayOpX6FKEdLfdwTULRxHC3yNZbMvGj1bu27PGUWsAcY9bimDWzYy0kdyP7KN8q1BA_-XiJWMK1YhUOw6e0upfeWjkhwmaM7uCbMNLcDI36-9ceLhQ41Hc/https://www.amazon.in/gp/aw/d/B0FQG8LLXS/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9317c4532cd69336039331e3d3625e92&hsa_cr_id=0&qid=1774775678&sr=1-3-e0fa1fdd-d857-4087-adda-5bd576b25987&aref=4IggwD6hNS&ref_=sbx_be_s_sparkle_dlcd_asin_2_price&pd_rd_w=ZRU1P&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=hvv03&pd_rd_r=fefdeab1-1b20-47df-a276-7dbc010e7de9
+      - img "Eligible for Prime."
+- button "Leave feedback on Sponsored ad": Sponsored
+- heading "Results" [level=2]
+- text: Check each product page for other buying options.
+- list:
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - 'link "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMTczMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-1-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ
+      - 'heading "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2]': "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"
+    - button "4.6 out of 5 stars, rating details"
+    - link "49 ratings":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMTczMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-1-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ#customerReviews
+    - text: 300+ bought in past month Price, product page
+    - 'link "₹93,499 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMTczMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-1-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ
+    - text: (22% off) Save extra with No Cost EMI FREE delivery Fri, 3 Apr
+    - button "Add to cart"
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - 'link "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMjYzMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsr_1_2_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-2-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ
+      - 'heading "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2]': "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"
+    - button "4.3 out of 5 stars, rating details"
+    - link "34 ratings":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMjYzMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsr_1_2_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-2-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ#customerReviews
+    - text: 200+ bought in past month Price, product page
+    - 'link "₹1,01,900 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYXRmOjMwMDcxNDEyOTAyMjYzMjo6MDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsr_1_2_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-2-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ
+    - text: (15% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - group "Amazon's Choice for \"iphone air\""
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFLWN5Z/ref=sr_1_3?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-3
+      - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White" [level=2]'
+    - button "4.5 out of 5 stars, rating details"
+    - link "10 ratings":
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFLWN5Z/ref=sr_1_3?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-3#customerReviews
+    - text: 100+ bought in past month Price, product page
+    - 'link "₹94,990 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFLWN5Z/ref=sr_1_3?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-3
+    - text: (21% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFJGP8S/ref=sr_1_4?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-4
+      - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2]'
+    - button "4.6 out of 5 stars, rating details"
+    - link "49 ratings":
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFJGP8S/ref=sr_1_4?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-4#customerReviews
+    - text: 300+ bought in past month Price, product page
+    - 'link "₹93,499 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFJGP8S/ref=sr_1_4?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-4
+    - text: (22% off) Save extra with No Cost EMI FREE delivery Fri, 3 Apr
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_5?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-5
+      - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2]'
+    - button "4.3 out of 5 stars, rating details"
+    - link "34 ratings":
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_5?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-5#customerReviews
+    - text: 200+ bought in past month Price, product page
+    - 'link "₹1,01,900 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFBDQJ1/ref=sr_1_5?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-5
+    - text: (15% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+- heading "Trending now" [level=2]
+- button "View Sponsored information or leave ad feedback": Sponsored
+- region "Trending now":
+  - list:
+    - listitem "1 of 5":
+      - group "colours available":
+        - list
+        - link "+1 other color/pattern":
+          - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+      - 'link "Sponsored Ad - iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+        - 'heading "Sponsored Ad - iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange" [level=2]': "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange"
+      - button "4.5 out of 5 stars, rating details"
+      - link "349 ratings":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ#customerReviews
+      - text: 500+ bought in past month Price, product page
+      - link "₹1,34,900":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+      - text: Save extra with No Cost EMI FREE delivery 1 - 4 Apr
+      - button "Add to cart"
+    - listitem "2 of 5":
+      - 'link "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMTczMjo6MTo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFJGP8S%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ
+        - 'heading "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2]': "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"
+      - button "4.6 out of 5 stars, rating details"
+      - link "49 ratings":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMTczMjo6MTo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFJGP8S%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ#customerReviews
+      - text: 300+ bought in past month Price, product page
+      - 'link "₹93,499 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMTczMjo6MTo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFJGP8S%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFJGP8S%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Dze73TjAwgj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ze73TjAwgj&sp_cr=ZAZ
+      - text: (22% off) Save extra with No Cost EMI FREE delivery Fri, 3 Apr
+      - button "Add to cart"
+    - listitem "3 of 5":
+      - group "colours available":
+        - list
+        - link "+2 other colors/patterns":
+          - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMzQzMjo6Mjo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFW4MVJ%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFW4MVJ%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D0lBADb3nlQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=0lBADb3nlQ&sp_cr=ZAZ
+      - 'link "Sponsored Ad - iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMzQzMjo6Mjo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFW4MVJ%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFW4MVJ%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D0lBADb3nlQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=0lBADb3nlQ&sp_cr=ZAZ
+        - 'heading "Sponsored Ad - iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver" [level=2]': "iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Silver"
+      - button "4.4 out of 5 stars, rating details"
+      - link "266 ratings":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMzQzMjo6Mjo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFW4MVJ%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFW4MVJ%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D0lBADb3nlQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=0lBADb3nlQ&sp_cr=ZAZ#customerReviews
+      - text: 300+ bought in past month Price, product page
+      - link "₹1,49,900":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMzQzMjo6Mjo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFW4MVJ%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFW4MVJ%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3D0lBADb3nlQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=0lBADb3nlQ&sp_cr=ZAZ
+      - text: Save extra with No Cost EMI FREE delivery 2 - 4 Apr
+      - button "Add to cart"
+    - listitem "4 of 5":
+      - 'link "Sponsored Ad - iPhone 16e 512 GB: Built for Apple Intelligence, A18 Chip, Supersized Battery Life, 48MP Fusion. Camera, 15.40 cm (6.1″) Super Retina XDR Display; Black"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDQ4ODExNzY2NTgzMjo6Mzo6&url=%2FiPhone-16e-512-Intelligence-Supersized%2Fdp%2FB0DXQJ1M7H%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0DXQJ1M7H%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DZr0hsswPcp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=Zr0hsswPcp&sp_cr=ZAZ
+        - 'heading "Sponsored Ad - iPhone 16e 512 GB: Built for Apple Intelligence, A18 Chip, Supersized Battery Life, 48MP Fusion. Camera, 15.40 cm (6.1″) Super Retina XDR Display; Black" [level=2]': "iPhone 16e 512 GB: Built for Apple Intelligence, A18 Chip, Supersized Battery Life, 48MP Fusion. Camera, 15.40 cm (6.1″) Super Retina XDR Display; Black"
+      - button "4.5 out of 5 stars, rating details"
+      - link "1,109 ratings":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDQ4ODExNzY2NTgzMjo6Mzo6&url=%2FiPhone-16e-512-Intelligence-Supersized%2Fdp%2FB0DXQJ1M7H%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0DXQJ1M7H%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DZr0hsswPcp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=Zr0hsswPcp&sp_cr=ZAZ#customerReviews
+      - text: Price, product page
+      - link "₹89,900":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDQ4ODExNzY2NTgzMjo6Mzo6&url=%2FiPhone-16e-512-Intelligence-Supersized%2Fdp%2FB0DXQJ1M7H%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0DXQJ1M7H%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DZr0hsswPcp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=Zr0hsswPcp&sp_cr=ZAZ
+      - text: Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+      - button "Add to cart"
+    - listitem "5 of 5":
+      - 'link "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMjYzMjo6NDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFBDQJ1%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ
+        - 'heading "Sponsored Ad - iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2]': "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"
+      - button "4.3 out of 5 stars, rating details"
+      - link "34 ratings":
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMjYzMjo6NDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFBDQJ1%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ#customerReviews
+      - text: 200+ bought in past month Price, product page
+      - 'link "₹1,01,900 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+        - /url: /sspa/click?ie=UTF8&spc=MToxODU1NTAxODU0NTE5NDU1OjE3NzQ3NzU2Nzg6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyMjYzMjo6NDo6&url=%2FiPhone-Air-256-GB-Promotion%2Fdp%2FB0FQFBDQJ1%2Fref%3Dsxin_14_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%253Aamzn1.sym.7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26crid%3D2E33650TKVUI8%26cv_ct_cx%3Diphone%2Bair%26keywords%3Diphone%2Bair%26pd_rd_i%3DB0FQFBDQJ1%26pd_rd_r%3D7ba2c18b-e8eb-477e-9f04-5e0b655ccb72%26pd_rd_w%3Du9Zmz%26pd_rd_wg%3Dupv46%26pf_rd_p%3D7e2c8ac4-9f12-4bcd-9497-a8ae54bc8764%26pf_rd_r%3DTSV3J1GVWZ9TGWAA2G8V%26qid%3D1774775678%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%252Caps%252C594%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DRZV09fQlxc%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=RZV09fQlxc&sp_cr=ZAZ
+      - text: (15% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+      - button "Add to cart"
+- heading "More results" [level=2]
+- list:
+  - listitem:
+    - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_6?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-6
+      - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2]'
+    - button "3.7 out of 5 stars, rating details"
+    - link "6 ratings":
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_6?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-6#customerReviews
+    - text: 50+ bought in past month Price, product page
+    - 'link "₹1,13,990 M.R.P: ₹1,39,900 M.R.P: ₹1,39,900"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFH6CV1/ref=sr_1_6?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-6
+    - text: (19% off) Save ₹5,000 with coupon FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_7?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-7
+      - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [level=2]'
+    - button "4.0 out of 5 stars, rating details"
+    - link "34 ratings":
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_7?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-7#customerReviews
+    - text: 200+ bought in past month Price, product page
+    - 'link "₹1,01,900 M.R.P: ₹1,19,900 M.R.P: ₹1,19,900"':
+      - /url: /iPhone-Air-256-GB-Promotion/dp/B0FQFTV1NP/ref=sr_1_7?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-7
+    - text: (15% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_8?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-8
+      - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White" [level=2]'
+    - button "5.0 out of 5 stars, rating details"
+    - link "2 ratings":
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_8?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-8#customerReviews
+    - text: Price, product page
+    - 'link "₹1,21,900 M.R.P: ₹1,39,900 M.R.P: ₹1,39,900"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQFJG6WN/ref=sr_1_8?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-8
+    - text: (13% off) Save ₹5,000 with coupon FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQG8LLXS/ref=sr_1_9?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-9
+      - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2]'
+    - button "3.2 out of 5 stars, rating details"
+    - link "3 ratings":
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQG8LLXS/ref=sr_1_9?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-9#customerReviews
+    - text: 50+ bought in past month Price, product page
+    - 'link "₹1,13,990 M.R.P: ₹1,39,900 M.R.P: ₹1,39,900"':
+      - /url: /iPhone-Air-512-GB-Promotion/dp/B0FQG8LLXS/ref=sr_1_9?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-9
+    - text: (19% off) Save ₹5,000 with coupon FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+  - listitem:
+    - link "iPhone Air (256 GB) - Space Black with Protect+ with AppleCare Services":
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYY8XM5/ref=sr_1_10?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-10
+      - heading "iPhone Air (256 GB) - Space Black with Protect+ with AppleCare Services" [level=2]
+    - text: Price, product page
+    - 'link "₹1,18,899 List: ₹1,36,899 List: ₹1,36,899"':
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYY8XM5/ref=sr_1_10?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-10
+    - text: (13% off) Up to 5% back with Amazon Pay ICICI card Delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG8WM6R/ref=sr_1_11?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-11
+      - 'heading "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2]'
+    - button "5.0 out of 5 stars, rating details"
+    - link "3 ratings":
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG8WM6R/ref=sr_1_11?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-11#customerReviews
+    - text: Price, product page
+    - 'link "₹1,32,490 M.R.P: ₹1,59,900 M.R.P: ₹1,59,900"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG8WM6R/ref=sr_1_11?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-11
+    - text: (17% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1K1FM/ref=sr_1_12?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-12
+      - 'heading "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [level=2]'
+    - button "2.9 out of 5 stars, rating details"
+    - link "4 ratings":
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1K1FM/ref=sr_1_12?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-12#customerReviews
+    - text: Price, product page
+    - 'link "₹1,32,490 M.R.P: ₹1,59,900 M.R.P: ₹1,59,900"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1K1FM/ref=sr_1_12?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-12
+    - text: (17% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+  - listitem:
+    - heading "Apple" [level=2]
+    - link "AirPods 4 Wireless Earbuds, Bluetooth Headphones, Personalised Spatial Audio, Sweat and Water Resistant, USB-C Charging Case, H2 Chip, Up to 30 Hours of Battery Life, Effortless Setup for iPhone":
+      - /url: /Apple-Bluetooth-Headphones-Personalised-Effortless/dp/B0DGJLL7V1/ref=sr_1_13?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-13
+      - heading "AirPods 4 Wireless Earbuds, Bluetooth Headphones, Personalised Spatial Audio, Sweat and Water Resistant, USB-C Charging Case, H2 Chip, Up to 30 Hours of Battery Life, Effortless Setup for iPhone" [level=2]
+    - button "4.2 out of 5 stars, rating details"
+    - link "1,015 ratings":
+      - /url: /Apple-Bluetooth-Headphones-Personalised-Effortless/dp/B0DGJLL7V1/ref=sr_1_13?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-13#customerReviews
+    - text: 1K+ bought in past month Price, product page
+    - 'link "₹11,999 ( ₹3,999.67 /count) M.R.P: ₹12,900 M.R.P: ₹12,900"':
+      - /url: /Apple-Bluetooth-Headphones-Personalised-Effortless/dp/B0DGJLL7V1/ref=sr_1_13?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-13
+    - text: (7% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 6 am - 10 am
+    - button "Add to cart"
+  - listitem:
+    - link "iPhone Air (256 GB) - Cloud White with Protect+ with AppleCare Services":
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYWYF7K/ref=sr_1_14?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-14
+      - heading "iPhone Air (256 GB) - Cloud White with Protect+ with AppleCare Services" [level=2]
+    - text: Price, product page
+    - 'link "₹1,11,989 List: ₹1,36,899 List: ₹1,36,899"':
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYWYF7K/ref=sr_1_14?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-14
+    - text: (18% off) Up to 5% back with Amazon Pay ICICI card Delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - link "iPhone Air (256 GB) - Sky Blue with Protect+ with AppleCare Services":
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYN1BF8/ref=sr_1_15?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-15
+      - heading "iPhone Air (256 GB) - Sky Blue with Protect+ with AppleCare Services" [level=2]
+    - text: Price, product page
+    - 'link "₹1,10,498 List: ₹1,36,899 List: ₹1,36,899"':
+      - /url: /iPhone-Air-256-GB-AppleCare/dp/B0GTYN1BF8/ref=sr_1_15?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-15
+    - text: (19% off) Up to 5% back with Amazon Pay ICICI card Delivery Fri, 3 Apr
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1TPG9/ref=sr_1_16?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-16
+      - 'heading "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2]'
+    - button "3.7 out of 5 stars, rating details"
+    - link "3 ratings":
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1TPG9/ref=sr_1_16?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-16#customerReviews
+    - text: Price, product page
+    - 'link "₹1,32,490 M.R.P: ₹1,59,900 M.R.P: ₹1,59,900"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQG1TPG9/ref=sr_1_16?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-16
+    - text: (17% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+  - listitem:
+    - 'link "iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Deep Blue"':
+      - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFV2XKS/ref=sr_1_17?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17
+      - 'heading "iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Deep Blue" [level=2]'
+    - button "4.4 out of 5 stars, rating details"
+    - link "266 ratings":
+      - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFV2XKS/ref=sr_1_17?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17#customerReviews
+    - text: 200+ bought in past month Price, product page
+    - link "₹1,49,900":
+      - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFV2XKS/ref=sr_1_17?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17
+    - text: Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+    - group "colours available":
+      - list:
+        - listitem:
+          - link "Deep Blue":
+            - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFV2XKS/ref=cs_sr_dp_1?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17
+        - listitem:
+          - link "Cosmic Orange":
+            - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFPHB1W/ref=cs_sr_dp_2?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17
+        - listitem:
+          - link "Silver":
+            - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFW4MVJ/ref=cs_sr_dp_3?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-17
+  - listitem:
+    - 'link "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQFVRC1B/ref=sr_1_18?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-18
+      - 'heading "iPhone Air 1 TB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Cloud White" [level=2]'
+    - button "3.3 out of 5 stars, rating details"
+    - link "2 ratings":
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQFVRC1B/ref=sr_1_18?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-18#customerReviews
+    - text: Price, product page
+    - 'link "₹1,41,900 M.R.P: ₹1,59,900 M.R.P: ₹1,59,900"':
+      - /url: /iPhone-Air-TB-Thinnest-Promotion/dp/B0FQFVRC1B/ref=sr_1_18?crid=2E33650TKVUI8&dib=eyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs&dib_tag=se&keywords=iphone+air&qid=1774775678&sprefix=iphone%2Caps%2C594&sr=8-18
+    - text: (11% off) Save extra with No Cost EMI FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow, 30 Mar
+    - button "Add to cart"
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - heading "Samsung" [level=2]
+    - link "Sponsored Ad - Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODIzMjo6MDo6&url=%2FSamsung-Creative-ProVisual-Customized-Processor%2Fdp%2FB0GL8BF2X2%2Fref%3Dsr_1_19_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-19-spons%26aref%3D1a7hTZhz3N%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=1a7hTZhz3N&sp_cr=ZAZ
+      - heading "Sponsored Ad - Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery" [level=2]: Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera with ProVisual Engine, Powerful Customized Processor and 4300mAh Battery
+    - text: 100+ bought in past month Price, product page
+    - link "₹87,999":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODIzMjo6MDo6&url=%2FSamsung-Creative-ProVisual-Customized-Processor%2Fdp%2FB0GL8BF2X2%2Fref%3Dsr_1_19_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-19-spons%26aref%3D1a7hTZhz3N%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=1a7hTZhz3N&sp_cr=ZAZ
+    - text: Flat INR 4000 Off on HDFC BankCards FREE delivery Fri, 3 Apr
+    - button "Add to cart"
+    - group "colours available":
+      - list
+      - link "+3 other colors/patterns":
+        - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODIzMjo6MDo6&url=%2FSamsung-Creative-ProVisual-Customized-Processor%2Fdp%2FB0GL8BF2X2%2Fref%3Dsr_1_19_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-19-spons%26aref%3D1a7hTZhz3N%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=1a7hTZhz3N&sp_cr=ZAZ
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - heading "Samsung" [level=2]
+    - link "Sponsored Ad - Galaxy S26 Ultra 5G (Black, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2OTUzMjo6MDo6&url=%2FSamsung-Storage-Privacy-Creative-Snapdragon%2Fdp%2FB0GL8GCDDP%2Fref%3Dsr_1_20_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-20-spons%26aref%3DYkvBhLwtod%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=YkvBhLwtod&sp_cr=ZAZ
+      - heading "Sponsored Ad - Galaxy S26 Ultra 5G (Black, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [level=2]: Galaxy S26 Ultra 5G (Black, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5
+    - button "5.0 out of 5 stars, rating details"
+    - link "1 ratings":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2OTUzMjo6MDo6&url=%2FSamsung-Storage-Privacy-Creative-Snapdragon%2Fdp%2FB0GL8GCDDP%2Fref%3Dsr_1_20_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-20-spons%26aref%3DYkvBhLwtod%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=YkvBhLwtod&sp_cr=ZAZ#customerReviews
+    - text: 300+ bought in past month Price, product page
+    - link "₹1,59,999":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2OTUzMjo6MDo6&url=%2FSamsung-Storage-Privacy-Creative-Snapdragon%2Fdp%2FB0GL8GCDDP%2Fref%3Dsr_1_20_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-20-spons%26aref%3DYkvBhLwtod%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=YkvBhLwtod&sp_cr=ZAZ
+    - text: Save extra with No Cost EMI FREE delivery Fri, 3 Apr Or fastest delivery Tomorrow 6 am - 10 am
+    - button "Add to cart"
+    - group "colours available":
+      - list
+      - link "+3 other colors/patterns":
+        - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2OTUzMjo6MDo6&url=%2FSamsung-Storage-Privacy-Creative-Snapdragon%2Fdp%2FB0GL8GCDDP%2Fref%3Dsr_1_20_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-20-spons%26aref%3DYkvBhLwtod%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=YkvBhLwtod&sp_cr=ZAZ
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - heading "Samsung" [level=2]
+    - link "Sponsored Ad - Galaxy S26 Plus 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODgzMjo6MDo6&url=%2FSamsung-Storage-Creative-Wireless-Charging%2Fdp%2FB0GL8KP32R%2Fref%3Dsr_1_21_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-21-spons%26aref%3D6NmppRSZPp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6NmppRSZPp&sp_cr=ZAZ
+      - heading "Sponsored Ad - Galaxy S26 Plus 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [level=2]: Galaxy S26 Plus 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging
+    - text: Price, product page
+    - link "₹1,19,999":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODgzMjo6MDo6&url=%2FSamsung-Storage-Creative-Wireless-Charging%2Fdp%2FB0GL8KP32R%2Fref%3Dsr_1_21_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-21-spons%26aref%3D6NmppRSZPp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6NmppRSZPp&sp_cr=ZAZ
+    - text: Flat INR 5000 Off on HDFC BankCards FREE delivery Tue, 31 Mar Or fastest delivery Tomorrow 8 am - 12 pm
+    - button "Add to cart"
+    - group "colours available":
+      - list
+      - link "+1 other color/pattern":
+        - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1OTU4ODM2ODgzMjo6MDo6&url=%2FSamsung-Storage-Creative-Wireless-Charging%2Fdp%2FB0GL8KP32R%2Fref%3Dsr_1_21_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-21-spons%26aref%3D6NmppRSZPp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=6NmppRSZPp&sp_cr=ZAZ
+  - listitem:
+    - button "View Sponsored information or leave ad feedback": Sponsored
+    - heading "Samsung" [level=2]
+    - link "Sponsored Ad - Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1NjcwNDIwNTYzMjo6MDo6&url=%2FSamsung-Smartphone-Whitesilver-Snapdragon-ProVisual%2Fdp%2FB0DSKL9MQ8%2Fref%3Dsr_1_22_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-22-spons%26aref%3D68cBiQftLh%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=68cBiQftLh&sp_cr=ZAZ
+      - heading "Sponsored Ad - Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life" [level=2]: Galaxy S25 Ultra 5G AI Smartphone (Titanium Whitesilver, 12GB RAM, 256GB Storage), 200MP Camera, S Pen Included, Long Battery Life
+    - button "4.4 out of 5 stars, rating details"
+    - link "904 ratings":
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1NjcwNDIwNTYzMjo6MDo6&url=%2FSamsung-Smartphone-Whitesilver-Snapdragon-ProVisual%2Fdp%2FB0DSKL9MQ8%2Fref%3Dsr_1_22_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-22-spons%26aref%3D68cBiQftLh%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=68cBiQftLh&sp_cr=ZAZ#customerReviews
+    - text: 50+ bought in past month
+    - link "Limited time deal":
+      - /url: /deals
+    - text: Price, product page
+    - 'link "₹1,19,999 M.R.P: ₹1,29,999 M.R.P: ₹1,29,999"':
+      - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1NjcwNDIwNTYzMjo6MDo6&url=%2FSamsung-Smartphone-Whitesilver-Snapdragon-ProVisual%2Fdp%2FB0DSKL9MQ8%2Fref%3Dsr_1_22_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-22-spons%26aref%3D68cBiQftLh%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=68cBiQftLh&sp_cr=ZAZ
+    - text: (8% off) Save extra with No Cost EMI FREE delivery Thu, 2 Apr
+    - button "Add to cart"
+    - group "colours available":
+      - list
+      - link "+3 other colors/patterns":
+        - /url: /sspa/click?ie=UTF8&spc=MTozNDQ1ODMwMTY2MjI1MzI1OjE3NzQ3NzU2Nzg6c3BfYnRmOjMwMDk1NjcwNDIwNTYzMjo6MDo6&url=%2FSamsung-Smartphone-Whitesilver-Snapdragon-ProVisual%2Fdp%2FB0DSKL9MQ8%2Fref%3Dsr_1_22_sspa%3Fcrid%3D2E33650TKVUI8%26dib%3DeyJ2IjoiMSJ9.Lfjyg46W2OwEIp5AGKL6RYuv_CDN3oHc712qA9EcIqWCaSHyr9uJpo9jCMdCbeGuwPwHfQA3xnu4_VVHmp4tiZSsHc8jeH4fvT9dKeBIv_Tk-GSZh-uEpi8Dsx0NMvekVTub_-1n9OZ33R4T3nPaiAnkBBy-5tjCKqo0KZ-OTZF6YJFoPbfmjJ8bzspYjkA5Ko3slNtv8GJ7Z_rptuITvPXNX9ws1WWOv0KGxDfIZVw.hQ7i50N50tI7bdA-xzF_zEif4eJ6Ic98LHtAu8FbQTs%26dib_tag%3Dse%26keywords%3Diphone%2Bair%26qid%3D1774775678%26sprefix%3Diphone%252Caps%252C594%26sr%3D8-22-spons%26aref%3D68cBiQftLh%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=68cBiQftLh&sp_cr=ZAZ
+- link "Sponsored video; click to navigate to featured product page. UCRAVO Airpods Electronic Screen 7 in 1 Cleaner Kit Laptop Keyboard Cleaning Tool for ipad Watch Computer Phone MacBook with 5ml Touchscreen Cleaners Mist":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPhS0j9jlGRRbZRuGp1t-d0AAAGdON-2QQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICC-D3zG/clv1c_ek-YBXPWFbbazjK3YqvSC82kWjKRmEUf76WD1AlCtzdVEltNYs47AoU9odf9tpN2ypvlTpNPP6affTRp3m_vbp38ielp44LGqypkD1NlzMI4hZVmEJJfETyY4PdC0mo01b8acEfh1sX7zwLflp0A2TjLIV2UogXTWlQQz7yg1KrHaYGJ9OO72r2ND9xtCJZgCHeM1mqKnglf0Om17-7k21jT1Zc1lSoXXJ0HHXzm7X0BQQI22QfiXP2LU_bmC86WIu9ubrh9yN4VAZuUDNUMszVnB4p8YitVDB0MSBTOSXK17OUFf7kx4-dfFccBL9teCooEOCAUp15-UuTDZb1kYO99EW5DeIGiB-yglAQXrOaR02vjM2VxzvdG19YidWCBQQeRRB8dD6DrzvrtxI7k-sDkty3pdQ8Jh4JlRbGyifCRt1NV3RtFYsqMUqlUtw_mRMZs6LrUH3Q2CXK5IhuqTdpDUxaWEiiYGguqsCb3BNhcUbCeOnFgIdFYk9MBO1iCfV2sBPV11LHe1TH1O01v_ggJqXhPURk7FcycC-r6AwJ-pDhEtIkGZo9zruMQR07xIEQaxwxmwHxLOYSlXbwdein7rw08CFMZ_PhncrE4Vbt8QripMYpyPZ_vrP9FX-laJ2Xq0lYebHqw8GS7_I9ZASY3RB6eoDkyQTRVyfAyhYPZTCt5pIHv6Zx-Ug0hq_DZquMDnBI_YRhWyAyOD5ocmMivqo25EpkAwE8mWAtpQe_csfpJktHcj3_Pv4FFVTpg0W5cNrliDCssOctTSkIRb0nA1OTLzYHg7h-tR3KJi3q7wZeZBJUU3X1M_5WmhKNYXy1RjbGTQ_7_ki_sI4MPCfKZoxBegHViSLViJpplJ635bPFd9AtM-k3U4hjZlrBSxGf167PDFcCI1o4gqLIfnd4TVEu97jtGOD9btWP56gZkrjygKih6QM54CjU5q6pOhsAOyjqOZXkkQLtLoCRE-M07DF8vjw2DK9uK5O2-ZPNsKNbmcFRW7Ff1yfNaFTbF7D3deQA2eLvY-fE0-hlTn0DWjDKsuPFYbaPE4E_6_6XgmRLMONjCKg-RukCahkoXlnhoVeuY3rPQA5jgxUx0o9hIDpwy4456bZkK8YaNgWn2fzRkjf21AFZ2yNVSJABZgml3_hv9u0t_npF-M2LvdLwkeU5U3tAGaTLGn-kv4h5T4AOVGqimNIJGz3i4wzwxVhXta1oriP2Bk30NDtvmA32NAyg-jWTULOXGi-UoRzdPvyJK9lheqaZu1L_idTCjpVSCrhkRVSJWLxqySbRwqhLm5umwle_lW-ShhsNJqb81vS2SwNQlDDRq99uO8O3y-NLdyZ6SDM0LW6F1dA8Q3YXN9GhAYxyo1WUKMPoqeG_2OH5xw9mmdcqpOK_KT2c40rd0srW_PYgBm5B_dRKZ7RnQFdCTbKJ0BKyFYxogdOQuhdZuU6fksaq4ZpIDHi_Dhk-5wkyWwLuQeupl5euHG8ieMk2TfkgNbFnqRJqC_bcfWNQZvzy0wO3jCgw7FO5RP0MRVrBEibebkxcExZ-PB_V-drUE6ibaDP1SqCknC4byUw3iuYkmhvMMYlxnBClOO_FUL2z3HSYzGMP6sM2N_iCse46kBKUP9RQS-auZMr9eLuP_of5HXw/https://www.amazon.in/dp/B0BM4NRLMT?aref=D1l6fGPk9S&pd_rd_i=B0BM4NRLMT&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pd_rd_wg=5koW7&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_w=ZovEL&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53
+- text: Sponsored
+- link "UCRAVO Airpods Electronic Screen 7 in 1 Cleaner Kit Laptop Keyboard Cleaning Tool for ipad Watch Computer Phone MacBook with 5ml Touchscreen Cleaners Mist":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPhS0j9jlGRRbZRuGp1t-d0AAAGdON-2QQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICC-D3zG/clv1c_ek-YBXPWFbbazjK3YqvSC82kWjKRmEUf76WD1AlCtzdVEltNYs47AoU9odf9tpN2ypvlTpNPP6affTRp3m_vbp38ielp44LGqypkD1NlzMI4hZVmEJJfETyY4PdC0mo01b8acEfh1sX7zwLflp0A2TjLIV2UogXTWlQQz7yg1KrHaYGJ9OO72r2ND9xtCJZgCHeM1mqKnglf0Om17-7k21jT1Zc1lSoXXJ0HHXzm7X0BQQI22QfiXP2LU_bmC86WIu9ubrh9yN4VAZuUDNUMszVnB4p8YitVDB0MSBTOSXK17OUFf7kx4-dfFccBL9teCooEOCAUp15-UuTDZb1kYO99EW5DeIGiB-yglAQXrOaR02vjM2VxzvdG19YidWCBQQeRRB8dD6DrzvrtxI7k-sDkty3pdQ8Jh4JlRbGyifCRt1NV3RtFYsqMUqlUtw_mRMZs6LrUH3Q2CXK5IhuqTdpDUxaWEiiYGguqsCb3BNhcUbCeOnFgIdFYk9MBO1iCfV2sBPV11LHe1TH1O01v_ggJqXhPURk7FcycC-r6AwJ-pDhEtIkGZo9zruMQR07xIEQaxwxmwHxLOYSlXbwdein7rw08CFMZ_PhncrE4Vbt8QripMYpyPZ_vrP9FX-laJ2Xq0lYebHqw8GS7_I9ZASY3RB6eoDkyQTRVyfAyhYPZTCt5pIHv6Zx-Ug0hq_DZquMDnBI_YRhWyAyOD5ocmMivqo25EpkAwE8mWAtpQe_csfpJktHcj3_Pv4FFVTpg0W5cNrliDCssOctTSkIRb0nA1OTLzYHg7h-tR3KJi3q7wZeZBJUU3X1M_5WmhKNYXy1RjbGTQ_7_ki_sI4MPCfKZoxBegHViSLViJpplJ635bPFd9AtM-k3U4hjZlrBSxGf167PDFcCI1o4gqLIfnd4TVEu97jtGOD9btWP56gZkrjygKih6QM54CjU5q6pOhsAOyjqOZXkkQLtLoCRE-M07DF8vjw2DK9uK5O2-ZPNsKNbmcFRW7Ff1yfNaFTbF7D3deQA2eLvY-fE0-hlTn0DWjDKsuPFYbaPE4E_6_6XgmRLMONjCKg-RukCahkoXlnhoVeuY3rPQA5jgxUx0o9hIDpwy4456bZkK8YaNgWn2fzRkjf21AFZ2yNVSJABZgml3_hv9u0t_npF-M2LvdLwkeU5U3tAGaTLGn-kv4h5T4AOVGqimNIJGz3i4wzwxVhXta1oriP2Bk30NDtvmA32NAyg-jWTULOXGi-UoRzdPvyJK9lheqaZu1L_idTCjpVSCrhkRVSJWLxqySbRwqhLm5umwle_lW-ShhsNJqb81vS2SwNQlDDRq99uO8O3y-NLdyZ6SDM0LW6F1dA8Q3YXN9GhAYxyo1WUKMPoqeG_2OH5xw9mmdcqpOK_KT2c40rd0srW_PYgBm5B_dRKZ7RnQFdCTbKJ0BKyFYxogdOQuhdZuU6fksaq4ZpIDHi_Dhk-5wkyWwLuQeupl5euHG8ieMk2TfkgNbFnqRJqC_bcfWNQZvzy0wO3jCgw7FO5RP0MRVrBEibebkxcExZ-PB_V-drUE6ibaDP1SqCknC4byUw3iuYkmhvMMYlxnBClOO_FUL2z3HSYzGMP6sM2N_iCse46kBKUP9RQS-auZMr9eLuP_of5HXw/https://www.amazon.in/UCRAVO-Electronic-Keyboard-Cleaning-Touchscreen/dp/B0BM4NRLMT/ref=sxbs_sbv_search_btf?aref=D1l6fGPk9S&content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&crid=2E33650TKVUI8&cv_ct_cx=iphone+air&keywords=iphone+air&pd_rd_i=B0BM4NRLMT&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&pd_rd_w=ZovEL&pd_rd_wg=5koW7&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&qid=1774775678&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone%2Caps%2C594&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+  - heading "UCRAVO Airpods Electronic Screen 7 in 1 Cleaner Kit Laptop Keyboard Cleaning Tool for ipad Watch Computer Phone MacBook with 5ml Touchscreen Cleaners Mist" [level=2]
+- button "4.1 out of 5 stars, rating details"
+- link "88 ratings":
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPhS0j9jlGRRbZRuGp1t-d0AAAGdON-2QQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICC-D3zG/clv1c_ek-YBXPWFbbazjK3YqvSC82kWjKRmEUf76WD1AlCtzdVEltNYs47AoU9odf9tpN2ypvlTpNPP6affTRp3m_vbp38ielp44LGqypkD1NlzMI4hZVmEJJfETyY4PdC0mo01b8acEfh1sX7zwLflp0A2TjLIV2UogXTWlQQz7yg1KrHaYGJ9OO72r2ND9xtCJZgCHeM1mqKnglf0Om17-7k21jT1Zc1lSoXXJ0HHXzm7X0BQQI22QfiXP2LU_bmC86WIu9ubrh9yN4VAZuUDNUMszVnB4p8YitVDB0MSBTOSXK17OUFf7kx4-dfFccBL9teCooEOCAUp15-UuTDZb1kYO99EW5DeIGiB-yglAQXrOaR02vjM2VxzvdG19YidWCBQQeRRB8dD6DrzvrtxI7k-sDkty3pdQ8Jh4JlRbGyifCRt1NV3RtFYsqMUqlUtw_mRMZs6LrUH3Q2CXK5IhuqTdpDUxaWEiiYGguqsCb3BNhcUbCeOnFgIdFYk9MBO1iCfV2sBPV11LHe1TH1O01v_ggJqXhPURk7FcycC-r6AwJ-pDhEtIkGZo9zruMQR07xIEQaxwxmwHxLOYSlXbwdein7rw08CFMZ_PhncrE4Vbt8QripMYpyPZ_vrP9FX-laJ2Xq0lYebHqw8GS7_I9ZASY3RB6eoDkyQTRVyfAyhYPZTCt5pIHv6Zx-Ug0hq_DZquMDnBI_YRhWyAyOD5ocmMivqo25EpkAwE8mWAtpQe_csfpJktHcj3_Pv4FFVTpg0W5cNrliDCssOctTSkIRb0nA1OTLzYHg7h-tR3KJi3q7wZeZBJUU3X1M_5WmhKNYXy1RjbGTQ_7_ki_sI4MPCfKZoxBegHViSLViJpplJ635bPFd9AtM-k3U4hjZlrBSxGf167PDFcCI1o4gqLIfnd4TVEu97jtGOD9btWP56gZkrjygKih6QM54CjU5q6pOhsAOyjqOZXkkQLtLoCRE-M07DF8vjw2DK9uK5O2-ZPNsKNbmcFRW7Ff1yfNaFTbF7D3deQA2eLvY-fE0-hlTn0DWjDKsuPFYbaPE4E_6_6XgmRLMONjCKg-RukCahkoXlnhoVeuY3rPQA5jgxUx0o9hIDpwy4456bZkK8YaNgWn2fzRkjf21AFZ2yNVSJABZgml3_hv9u0t_npF-M2LvdLwkeU5U3tAGaTLGn-kv4h5T4AOVGqimNIJGz3i4wzwxVhXta1oriP2Bk30NDtvmA32NAyg-jWTULOXGi-UoRzdPvyJK9lheqaZu1L_idTCjpVSCrhkRVSJWLxqySbRwqhLm5umwle_lW-ShhsNJqb81vS2SwNQlDDRq99uO8O3y-NLdyZ6SDM0LW6F1dA8Q3YXN9GhAYxyo1WUKMPoqeG_2OH5xw9mmdcqpOK_KT2c40rd0srW_PYgBm5B_dRKZ7RnQFdCTbKJ0BKyFYxogdOQuhdZuU6fksaq4ZpIDHi_Dhk-5wkyWwLuQeupl5euHG8ieMk2TfkgNbFnqRJqC_bcfWNQZvzy0wO3jCgw7FO5RP0MRVrBEibebkxcExZ-PB_V-drUE6ibaDP1SqCknC4byUw3iuYkmhvMMYlxnBClOO_FUL2z3HSYzGMP6sM2N_iCse46kBKUP9RQS-auZMr9eLuP_of5HXw/https://www.amazon.in/UCRAVO-Electronic-Keyboard-Cleaning-Touchscreen/dp/B0BM4NRLMT/ref=sxbs_sbv_search_btf?aref=D1l6fGPk9S&content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&crid=2E33650TKVUI8&cv_ct_cx=iphone+air&keywords=iphone+air&pd_rd_i=B0BM4NRLMT&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&pd_rd_w=ZovEL&pd_rd_wg=5koW7&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&qid=1774775678&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone%2Caps%2C594&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55#customerReviews
+- text: Price, product page
+- 'link "₹599 M.R.P: ₹1,299 M.R.P: ₹1,299"':
+  - /url: https://aax-eu-zaz.amazon.in/x/c/JPhS0j9jlGRRbZRuGp1t-d0AAAGdON-2QQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICC-D3zG/clv1c_ek-YBXPWFbbazjK3YqvSC82kWjKRmEUf76WD1AlCtzdVEltNYs47AoU9odf9tpN2ypvlTpNPP6affTRp3m_vbp38ielp44LGqypkD1NlzMI4hZVmEJJfETyY4PdC0mo01b8acEfh1sX7zwLflp0A2TjLIV2UogXTWlQQz7yg1KrHaYGJ9OO72r2ND9xtCJZgCHeM1mqKnglf0Om17-7k21jT1Zc1lSoXXJ0HHXzm7X0BQQI22QfiXP2LU_bmC86WIu9ubrh9yN4VAZuUDNUMszVnB4p8YitVDB0MSBTOSXK17OUFf7kx4-dfFccBL9teCooEOCAUp15-UuTDZb1kYO99EW5DeIGiB-yglAQXrOaR02vjM2VxzvdG19YidWCBQQeRRB8dD6DrzvrtxI7k-sDkty3pdQ8Jh4JlRbGyifCRt1NV3RtFYsqMUqlUtw_mRMZs6LrUH3Q2CXK5IhuqTdpDUxaWEiiYGguqsCb3BNhcUbCeOnFgIdFYk9MBO1iCfV2sBPV11LHe1TH1O01v_ggJqXhPURk7FcycC-r6AwJ-pDhEtIkGZo9zruMQR07xIEQaxwxmwHxLOYSlXbwdein7rw08CFMZ_PhncrE4Vbt8QripMYpyPZ_vrP9FX-laJ2Xq0lYebHqw8GS7_I9ZASY3RB6eoDkyQTRVyfAyhYPZTCt5pIHv6Zx-Ug0hq_DZquMDnBI_YRhWyAyOD5ocmMivqo25EpkAwE8mWAtpQe_csfpJktHcj3_Pv4FFVTpg0W5cNrliDCssOctTSkIRb0nA1OTLzYHg7h-tR3KJi3q7wZeZBJUU3X1M_5WmhKNYXy1RjbGTQ_7_ki_sI4MPCfKZoxBegHViSLViJpplJ635bPFd9AtM-k3U4hjZlrBSxGf167PDFcCI1o4gqLIfnd4TVEu97jtGOD9btWP56gZkrjygKih6QM54CjU5q6pOhsAOyjqOZXkkQLtLoCRE-M07DF8vjw2DK9uK5O2-ZPNsKNbmcFRW7Ff1yfNaFTbF7D3deQA2eLvY-fE0-hlTn0DWjDKsuPFYbaPE4E_6_6XgmRLMONjCKg-RukCahkoXlnhoVeuY3rPQA5jgxUx0o9hIDpwy4456bZkK8YaNgWn2fzRkjf21AFZ2yNVSJABZgml3_hv9u0t_npF-M2LvdLwkeU5U3tAGaTLGn-kv4h5T4AOVGqimNIJGz3i4wzwxVhXta1oriP2Bk30NDtvmA32NAyg-jWTULOXGi-UoRzdPvyJK9lheqaZu1L_idTCjpVSCrhkRVSJWLxqySbRwqhLm5umwle_lW-ShhsNJqb81vS2SwNQlDDRq99uO8O3y-NLdyZ6SDM0LW6F1dA8Q3YXN9GhAYxyo1WUKMPoqeG_2OH5xw9mmdcqpOK_KT2c40rd0srW_PYgBm5B_dRKZ7RnQFdCTbKJ0BKyFYxogdOQuhdZuU6fksaq4ZpIDHi_Dhk-5wkyWwLuQeupl5euHG8ieMk2TfkgNbFnqRJqC_bcfWNQZvzy0wO3jCgw7FO5RP0MRVrBEibebkxcExZ-PB_V-drUE6ibaDP1SqCknC4byUw3iuYkmhvMMYlxnBClOO_FUL2z3HSYzGMP6sM2N_iCse46kBKUP9RQS-auZMr9eLuP_of5HXw/https://www.amazon.in/UCRAVO-Electronic-Keyboard-Cleaning-Touchscreen/dp/B0BM4NRLMT/ref=sxbs_sbv_search_btf?aref=D1l6fGPk9S&content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&crid=2E33650TKVUI8&cv_ct_cx=iphone+air&keywords=iphone+air&pd_rd_i=B0BM4NRLMT&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&pd_rd_w=ZovEL&pd_rd_wg=5koW7&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&qid=1774775678&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone%2Caps%2C594&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+- text: (54% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Fri, 3 Apr
+- heading "Related searches" [level=2]
+- list:
+  - listitem:
+    - link "iphone airpods":
+      - /url: /s?k=iphone+airpods&ref=rsl_sug_0_0&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+  - listitem:
+    - link "iphone 14":
+      - /url: /s?k=iphone+14&ref=rsl_sug_0_3&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+  - listitem:
+    - link "iphone 13":
+      - /url: /s?k=iphone+13&ref=rsl_sug_0_1&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+  - listitem:
+    - link "iphone 15":
+      - /url: /s?k=iphone+15&ref=rsl_sug_0_4&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+  - listitem:
+    - link "ipad":
+      - /url: /s?k=ipad&ref=rsl_sug_0_2&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+  - listitem:
+    - link "ipad pro":
+      - /url: /s?k=ipad+pro&ref=rsl_sug_0_5&pd_rd_w=Icis7&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=TSV3J1GVWZ9TGWAA2G8V&pd_rd_wg=5koW7&pd_rd_r=cc5823ce-1e01-4b76-a254-1c2e1f5cbe53&qid=1774775678
+- navigation "pagination":
+  - list:
+    - listitem:
+      - button "Previous" [disabled]
+    - listitem:
+      - button "Page 1": "1"
+    - listitem:
+      - button "Go to page 2": "2"
+    - listitem:
+      - button "Go to page 3": "3"
+    - button [disabled]
+    - button "20" [disabled]
+    - listitem:
+      - button "Go to next page, page 2": Next
+- heading "Need help?" [level=2]
+- link "Visit the help section":
+  - /url: /gp/help/customer/display.html?nodeId=201889520
+- text: or
+- link "contact us":
+  - /url: /gp/help/customer/contact-us
+- link "Go back to filtering menu":
+  - /url: "#s-skipLinkTargetForFilterOptions"
+- dialog "Filters":
+  - link "Skip to main search results":
+    - /url: "#s-skipLinkTargetForMainSearchResults"
+  - group "Delivery Day":
+    - heading "Delivery Day" [level=2]
+    - list "Delivery Day":
+      - listitem:
+        - link "Apply the filter Get It by Tomorrow to narrow results":
+          - /url: /s?k=iphone+air&rh=p_90%3A6741118031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=6741116031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_90_1&ds=v1%3AXXWnL2CjBK3CmWMHqysKAgE2JLVuLlUWBKIC%2BK1GThY
+          - text: Get It by Tomorrow
+      - listitem:
+        - link "Apply the filter Get It in 2 Days to narrow results":
+          - /url: /s?k=iphone+air&rh=p_90%3A20912642031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=6741116031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_90_2&ds=v1%3AqOw50mjkVywTlaJ5cZgQ8k57DtU5%2F4olPWaM3%2FSxKU4
+          - text: Get It in 2 Days
+    - heading "Eligible for Free Shipping" [level=2]
+    - list "Eligible for Free Shipping":
+      - listitem:
+        - link "Apply the filter Free Shipping to narrow results":
+          - /url: /s?k=iphone+air&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=205563694031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3Axxwk3dGbw%2F7qN%2BP54d5dDGw96x9I%2B6sME0C5Hb%2B66Ms
+          - text: Free Shipping Get FREE Shipping on eligible orders shipped by Amazon
+  - group "Customer Review":
+    - heading "Customer Review" [level=2]
+    - list "Customer Review":
+      - listitem:
+        - link "Apply the filter 4 Stars & Up to narrow results":
+          - /url: /s?k=iphone+air&rh=p_72%3A1318476031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=1318475031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_72_1&ds=v1%3AdkSeEV7cQWJe0cW1hEvsQSGYzfxhFVKTAhcA18IzlDk
+          - text: 4 Stars & Up
+  - group "Deals & Discounts":
+    - heading "Deals & Discounts" [level=2]
+    - list "Deals & Discounts":
+      - listitem:
+        - link "All Discounts":
+          - /url: /s?k=iphone+air&rh=p_n_deal_type%3A26921226031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=26921223031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_deal_type_1&ds=v1%3A2FFRzhF8ejLgqojfBm4wAW8tq4nK%2BuBgS7a7Ab29lgk
+      - listitem:
+        - link "Today's Deals":
+          - /url: /s?k=iphone+air&rh=p_n_deal_type%3A26921224031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=26921223031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_deal_type_2&ds=v1%3Ar%2Bg9er4CsEN0cKRaAHyBqDTKzePr7Y6cCn0p8xwX2TM
+  - group "Availability":
+    - heading "Availability" [level=2]
+    - list "Availability":
+      - listitem:
+        - link "Apply the filter Include Out of Stock to narrow results":
+          - /url: /s?k=iphone+air&rh=p_n_availability%3A1318485031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=1318483031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_availability_2&ds=v1%3A%2BFhbbUfNhLiawEt%2BVz3p6SgKGf%2FqR8CMXh0g%2B4y1WhE
+          - text: Include Out of Stock
+  - group "Pay On Delivery":
+    - heading "Pay On Delivery" [level=2]
+    - list "Pay On Delivery":
+      - listitem:
+        - link "Apply the filter Eligible for Pay On Delivery to narrow results":
+          - /url: /s?k=iphone+air&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=4931670031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AFOgQaQi%2FG5rgKT9Q%2FqrJpqdZHQbLZXs5TiBcqnmoPIw
+          - text: Eligible for Pay On Delivery
+  - group "Local Market":
+    - heading "Local Market" [level=2]
+    - list "Local Market":
+      - listitem:
+        - link "Apply the filter Amazon Fresh to narrow results":
+          - /url: /s?k=iphone+air&rh=p_n_alm_brand_id%3A17107035031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=17107034031&sprefix=iphone%2Caps%2C594&ref=sr_nr_p_n_alm_brand_id_1&ds=v1%3AcyMVtmh4fWzrz41ks7IXbHykYjoih%2FjSYeA6StGozXQ
+          - text: Amazon Fresh
+  - group "Category":
+    - heading "Category" [level=2]
+    - list "Category":
+      - listitem:
+        - link "Bags, Wallets and Luggage":
+          - /url: /s?k=iphone+air&rh=n%3A2454169031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_1&ds=v1%3AgTMiIUMdNbiFIn4Q8hikZv3qR2LuxSylPuWrjHVKgeI
+      - list
+      - listitem:
+        - link "Car & Motorbike":
+          - /url: /s?k=iphone+air&rh=n%3A4772060031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_2&ds=v1%3AoB0IrX3vEuwjWHVg%2FEToVXVY2XJx6E%2FKrtkVvLZ7pSU
+      - list
+      - listitem:
+        - link "Computers & Accessories":
+          - /url: /s?k=iphone+air&rh=n%3A976392031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_3&ds=v1%3A7r7G0JdMQ7wbeJltjFVwBNSb4HEYEQKEEiIJ8%2FPF4RQ
+      - list
+      - listitem:
+        - link "Electronics":
+          - /url: /s?k=iphone+air&rh=n%3A976419031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_4&ds=v1%3APK5U7Zw93c6iVH7cOx4YMlFhwl0214s8w19epn09PMk
+      - list
+      - listitem:
+        - link "Fashion":
+          - /url: /s?k=iphone+air&rh=n%3A6648217031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_5&ds=v1%3AV4U%2Fpv89E52ZdQcKXDAhAcRLDI1IhAhgaGdcLpDLI2c
+      - list
+      - listitem:
+        - link "Home & Kitchen":
+          - /url: /s?k=iphone+air&rh=n%3A976442031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_6&ds=v1%3AJum%2FlNcUI%2B712fHEC4uoa%2BVmARgqSkZrgf1uTwO2quw
+      - list
+      - listitem:
+        - link "Home Improvement":
+          - /url: /s?k=iphone+air&rh=n%3A3704992031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_7&ds=v1%3A66PcGsHKd1VOMRvEirUbpACHLF5%2Bs0nzUZnOgV%2FzN4o
+      - list
+      - listitem:
+        - link "Industrial & Scientific":
+          - /url: /s?k=iphone+air&rh=n%3A5866078031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_8&ds=v1%3AWqS6T6sg5OYXzyIYIDWvV0WyuoAaq4I3AxhZISId%2BMA
+      - list
+      - listitem:
+        - link "Jewellery":
+          - /url: /s?k=iphone+air&rh=n%3A1951048031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_9&ds=v1%3A2d0CDuUDuQF%2FTfVFJOrPqyj238CpOUqkv5oMbQGDvXo
+      - list
+      - listitem:
+        - link "Musical Instruments":
+          - /url: /s?k=iphone+air&rh=n%3A3677697031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_10&ds=v1%3AWxtldb7U2ZdFRvvsS6s1apBOTf4SVXO%2FbWvNLNF7ftE
+      - list
+      - listitem:
+        - link "Office Products":
+          - /url: /s?k=iphone+air&rh=n%3A2454172031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_11&ds=v1%3A%2BiEajht8Xyi62ILL57uT%2FN0KWnEBnzgf0JIb84ADNNc
+      - list
+      - listitem:
+        - link "Pet Supplies":
+          - /url: /s?k=iphone+air&rh=n%3A2454181031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_12&ds=v1%3AFF8dN%2F6cDzGkU1DocKrq8Q4ktkcTZKf72x2Pzvcx%2FtA
+      - list
+      - listitem:
+        - link "Sports, Fitness & Outdoors":
+          - /url: /s?k=iphone+air&rh=n%3A1984443031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_13&ds=v1%3AvSzKVxWluCg%2Fhby0mooDoRuS78e73HFPnegCvM5%2BBYw
+      - list
+      - listitem:
+        - link "Toys & Games":
+          - /url: /s?k=iphone+air&rh=n%3A1350380031&dc&crid=2E33650TKVUI8&qid=1774775678&rnid=3576079031&sprefix=iphone%2Caps%2C594&ref=sr_nr_n_14&ds=v1%3A8rDBRimy3%2FEx4dYE7lI3%2FvbKeM4kLNeogDCi%2B42Bb%2BE
+      - list
+- complementary "Your recently viewed items and featured recommendations"
+- button "Back to top"
+- heading "Get to Know Us" [level=6]
+- list:
+  - listitem:
+    - link "About Amazon":
+      - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+  - listitem:
+    - link "Careers":
+      - /url: https://amazon.jobs
+  - listitem:
+    - link "Press Releases":
+      - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+  - listitem:
+    - link "Amazon Science":
+      - /url: https://www.amazon.science
+- heading "Connect with Us" [level=6]
+- list:
+  - listitem:
+    - link "Facebook":
+      - /url: https://www.facebook.com/AmazonIN
+  - listitem:
+    - link "Twitter":
+      - /url: https://x.com/AmazonIN
+  - listitem:
+    - link "Instagram":
+      - /url: https://www.instagram.com/amazondotin
+- heading "Make Money with Us" [level=6]
+- list:
+  - listitem:
+    - link "Sell on Amazon":
+      - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+  - listitem:
+    - link "Sell under Amazon Accelerator":
+      - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+  - listitem:
+    - link "Protect and Build Your Brand":
+      - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+  - listitem:
+    - link "Amazon Global Selling":
+      - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+  - listitem:
+    - link "Supply to Amazon":
+      - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+  - listitem:
+    - link "Become an Affiliate":
+      - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+  - listitem:
+    - link "Fulfilment by Amazon":
+      - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+  - listitem:
+    - link "Advertise Your Products":
+      - /url: https://advertising.amazon.in/?ref=Amz.in
+  - listitem:
+    - link "Amazon Pay on Merchants":
+      - /url: https://www.amazonpay.in/merchant
+- heading "Let Us Help You" [level=6]
+- list:
+  - listitem:
+    - link "Your Account":
+      - /url: /gp/css/homepage.html?ref_=footer_ya
+  - listitem:
+    - link "Returns Centre":
+      - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+  - listitem:
+    - link "Recalls and Product Safety Alerts":
+      - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+  - listitem:
+    - link "100% Purchase Protection":
+      - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+  - listitem:
+    - link "Amazon App Download":
+      - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+  - listitem:
+    - link "Help":
+      - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+- link "Amazon India Home":
+  - /url: /ref=footer_logo
+- link "Choose a language for shopping. Current selection is English.":
+  - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+  - text: English
+- button "Expand to Change Language or Country"
+- button "Choose a country/region for shopping. The current selection is India.": India
+- list:
+  - listitem:
+    - link "AbeBooks Books, art & collectibles":
+      - /url: https://www.abebooks.com/
+      - heading "AbeBooks" [level=5]
+      - text: Books, art & collectibles
+  - listitem:
+    - link "Amazon Web Services Scalable Cloud Computing Services":
+      - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+      - heading "Amazon Web Services" [level=5]
+      - text: Scalable Cloud Computing Services
+  - listitem:
+    - link "Audible Download Audio Books":
+      - /url: https://www.audible.in/
+      - heading "Audible" [level=5]
+      - text: Download Audio Books
+  - listitem:
+    - link "IMDb Movies, TV & Celebrities":
+      - /url: https://www.imdb.com/
+      - heading "IMDb" [level=5]
+      - text: Movies, TV & Celebrities
+- list:
+  - listitem:
+    - link "Shopbop Designer Fashion Brands":
+      - /url: https://www.shopbop.com/
+      - heading "Shopbop" [level=5]
+      - text: Designer Fashion Brands
+  - listitem:
+    - link "Amazon Business Everything For Your Business":
+      - /url: /business?ref=footer_aingw
+      - heading "Amazon Business" [level=5]
+      - text: Everything For Your Business
+  - listitem:
+    - link "Amazon Prime Music 100 million songs, ad-free Over 15 million podcast episodes":
+      - /url: /music/prime?ref=footer_apm
+      - heading "Amazon Prime Music" [level=5]
+      - text: 100 million songs, ad-free Over 15 million podcast episodes
+- list:
+  - listitem:
+    - link "Conditions of Use & Sale":
+      - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+  - listitem:
+    - link "Privacy Notice":
+      - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+  - listitem:
+    - link "Interest-Based Ads":
+      - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+- text: © 1996-2026, Amazon.com, Inc. or its affiliates
+```
