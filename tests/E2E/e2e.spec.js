@@ -55,7 +55,6 @@ test('Full E2E Flow - POM', async ({ page }) => {
   await checkout.finish();
 
 
-
   const msg = await checkout.verifySuccess();
   expect(msg).toContain('Thank you');
 
